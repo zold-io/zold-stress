@@ -43,7 +43,7 @@ Gem::Specification.new do |s|
   s.add_runtime_dependency 'concurrent-ruby', '~>1.1'
   s.add_runtime_dependency 'parallelize', '0.4.1'
   s.add_runtime_dependency 'slop', '4.10.1'
-  s.add_runtime_dependency 'zold', '0.29.30'
+  s.add_runtime_dependency 'zold', '0.32.1'
   s.add_development_dependency 'codecov', '0.6.0'
   s.add_development_dependency 'cucumber', '1.3.11'
   s.add_development_dependency 'minitest', '5.11.3'
