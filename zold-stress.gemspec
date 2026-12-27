@@ -39,17 +39,17 @@ Gem::Specification.new do |s|
   s.test_files = s.files.grep(%r{^(test|features)/})
   s.rdoc_options = ['--charset=UTF-8']
   s.extra_rdoc_files = ['README.md', 'LICENSE.txt']
-  s.add_runtime_dependency 'backtrace', '0.3.0'
+  s.add_runtime_dependency 'backtrace', '0.4.1'
   s.add_runtime_dependency 'concurrent-ruby', '~>1.1'
   s.add_runtime_dependency 'parallelize', '0.4.1'
-  s.add_runtime_dependency 'slop', '4.10.1'
+  s.add_runtime_dependency 'slop', '4.6.2'
   s.add_runtime_dependency 'zold', '0.29.30'
   s.add_development_dependency 'codecov', '0.6.0'
-  s.add_development_dependency 'cucumber', '1.3.11'
-  s.add_development_dependency 'minitest', '5.11.3'
-  s.add_development_dependency 'random-port', '0.3.0'
-  s.add_development_dependency 'rdoc', '6.17.0'
-  s.add_development_dependency 'rspec-rails', '3.8.1'
+  s.add_development_dependency 'cucumber', '9.2.1'
+  s.add_development_dependency 'minitest', '5.26.1'
+  s.add_development_dependency 'random-port', '0.7.1'
+  s.add_development_dependency 'rdoc', '7.2.0'
+  s.add_development_dependency 'rspec-rails', '7.1.1'
   s.add_development_dependency 'rubocop', '0.62.0'
   s.add_development_dependency 'rubocop-rspec', '1.31.0'
 end
