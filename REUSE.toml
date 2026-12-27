@@ -1,0 +1,10 @@
+# SPDX-FileCopyrightText: Copyright (c) 2018-2026 Yegor Bugayenko
+# SPDX-License-Identifier: MIT
+
+version = 1
+
+[[annotations]]
+path = "**"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "Copyright (c) 2018-2026 Yegor Bugayenko"
+SPDX-License-Identifier = "MIT"
