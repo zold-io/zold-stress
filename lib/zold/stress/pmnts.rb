@@ -47,17 +47,19 @@ module Zold::Stress
     end
 
     def send
-      raise 'Too few wallets in the pool' if @wallets.all.count < 2
-      paid = []
       all = @wallets.all
+      raise 'Too few wallets in the pool' if all.count < 2
+      paid = []
+      minimum = Zold::Amount.new(zld: 0.0001)
       Tempfile.open do |f|
         File.write(f, @pvt.to_s)
         loop do
-          source = all.sample
-          balance = @wallets.acq(source, &:balance)
-          next if balance.negative? || balance.zero?
-          amount = balance / all.count
-          next if amount < Zold::Amount.new(zld: 0.0001)
+          eligible = all.map do |id|
+            [id, @wallets.acq(id, &:balance) / all.count]
+          end
+          eligible.reject! { |_, value| value < minimum }
+          raise 'No wallet can fund the minimum payment' if eligible.empty?
+          source, amount = eligible.sample
           loop do
             target = all.sample
             next if source == target
